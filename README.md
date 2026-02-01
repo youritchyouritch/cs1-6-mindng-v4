@@ -85,5 +85,3 @@ You are ready — dominate every round.
   <img src="https://img.shields.io/badge/Update-January_2026-blue?style=for-the-badge&logo=calendar&logoColor=white">
   <img src="https://img.shields.io/badge/Platform-Windows-green?style=for-the-badge&logo=windows&logoColor=white">
 </p>
-
-**Short SEO Description** (for search traffic):
